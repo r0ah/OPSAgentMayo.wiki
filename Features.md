@@ -4,13 +4,13 @@
 
 * Shortened materials description when modifying weapons, now with highlights and icons
 
-<p align="center"><img width="450" src="https://github.com/roahnosh/OPSAgentMayo/wiki/Features/images/1077678159-2017-06-19-045852.jpg"></p>
+<p align="center"><img width="450" src="https://raw.githubusercontent.com/wiki/images/1077678159-2017-06-19-045852.jpg"></p>
 
 * Added NPC weapon names and also arranged some weapon names so that each can be sorted properly
 
 * Arranged weapon description. Smaller fonts but less scrolling now.
 
-<p align="center"><img width="450" src="https://github.com/roahnosh/OPSAgentMayo/wiki/Features/images/1787919080-2017-07-15-122820.png"></p>
+<p align="center"><img width="450" src="https://raw.githubusercontent.com/wiki/images/1787919080-2017-07-15-122820.png"></p>
 
 ## Mod Functions ##
 
