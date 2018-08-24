@@ -8,4 +8,6 @@
 
 [[Config]]
 
+[Changelog](https://github.com/roahnosh/OPSAgentMayo/blob/master/CHANGELOG.md)
+
 [[Downloads]]
