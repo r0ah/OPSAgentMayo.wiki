@@ -1,4 +1,4 @@
-The `[const/script/const.lua](https://github.com/roahnosh/OPSAgentMayo/blob/master/const/script/const.lua)` can now be configured. By using the lua file you can override the default values defined either on the savedata/eboot.
+The [const/script/const.lua](https://github.com/roahnosh/OPSAgentMayo/blob/master/const/script/const.lua) can now be configured. By using the lua file you can override the default values defined either on the savedata/eboot.
 
 Let's be clear here. The mod is clean and the const.lua is set to its default value so **both are safe to use offline and online**. What can get you banned is if you start messing with the `const.lua`. Like if you change variables for the PVP's GDPP scoring and you set it so that you can receive 9,999,999 for one match only? Great scott! Pray that the match log is not recorded on the PSN server.
 

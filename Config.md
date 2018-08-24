@@ -1,4 +1,4 @@
-Mod can be configured to some extent by editing the `[config.lua](https://github.com/roahnosh/OPSAgentMayo/blob/master/const/script/const.lua)`.
+Mod can be configured to some extent by editing the [config.lua](https://github.com/roahnosh/OPSAgentMayo/blob/master/const/script/const.lua).
 
 If you want to change how Sinner's idle animation in the title screen for example:
 

@@ -8,4 +8,4 @@
 
 [[Config]]
 
-[[Download]]
+[[Downloads]]
